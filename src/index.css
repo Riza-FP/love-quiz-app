@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-valentine-50: #fff0f3;
+  --color-valentine-100: #ffccd5;
+  --color-valentine-200: #ffb3c1;
+  --color-valentine-300: #ff8fa3;
+  --color-valentine-400: #ff758f;
+  --color-valentine-500: #ff4d6d;
+  --color-valentine-600: #c9184a;
+  --color-valentine-700: #a4133c;
+  --color-valentine-800: #800f2f;
+  --color-valentine-900: #590d22;
+
+  /* Fonts */
+  --font-romantic: "Dancing Script", cursive;
+  --font-heading: "Pacifico", cursive;
+  --font-body: "Poppins", sans-serif;
+
+  /* Animations */
+  --animate-float: float 3s ease-in-out infinite;
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+
+  @keyframes float {
+
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+}
+
+/* Layer directives replaced by v4 mechanics, but for custom classes we use standard CSS */
+
+@layer base {
+  body {
+    @apply bg-valentine-50 text-valentine-900 font-body antialiased overflow-x-hidden selection:bg-valentine-300 selection:text-white;
+  }
+}
+
+.romantic-gradient {
+  background: radial-gradient(circle at 50% 50%, #fff0f3 0%, #ffccd5 100%);
+}
+
+.glass-card {
+  @apply bg-white/40 backdrop-blur-xl border border-white/60 rounded-3xl;
+  box-shadow: 0 8px 32px 0 rgba(255, 182, 193, 0.37);
+}
+
+.glass-button {
+  @apply bg-white/50 backdrop-blur-sm border border-white/50 shadow-lg hover:shadow-xl hover:bg-white/70 transition-all duration-300;
+}
+
+.text-shadow-sm {
+  text-shadow: 2px 2px 4px rgba(255, 182, 193, 0.5);
+}
+
+.text-shadow-lg {
+  text-shadow: 4px 4px 8px rgba(164, 19, 60, 0.2);
+}
