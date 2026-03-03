@@ -1,16 +1,16 @@
-# 💖 Love Quiz
+# Love Quiz
 
 Sebuah mini-game kuis cinta interaktif bertema Valentine yang dibuat dengan penuh perasaan.
 
 ## Fitur
 
-- 🎬 **Story Mode** — Intro cerita yang romantis sebelum kuis dimulai
-- ❤️ **Heart Meter** — Indikator "Level Cinta" pengganti angka biasa
-- 💬 **Reaksi Personal** — Respon unik untuk setiap jawaban benar/salah
-- 🔓 **Kenangan Terbuka** — Foto kenangan terbuka setelah menjawab dengan benar
-- 🎁 **Sistem Hadiah** — Kupon cinta yang bisa diklaim untuk skor tinggi
-- 🤫 **Ending Rahasia** — Pesan spesial tersembunyi untuk yang benar-benar kenal!
-- 🎊 **Efek Konfeti** — Perayaan di layar hasil
+- **Story Mode** — Intro cerita yang romantis sebelum kuis dimulai
+- **Heart Meter** — Indikator "Level Cinta" pengganti angka biasa
+- **Reaksi Personal** — Respon unik untuk setiap jawaban benar/salah
+- **Kenangan Terbuka** — Foto kenangan terbuka setelah menjawab dengan benar
+- **Sistem Hadiah** — Kupon cinta yang bisa diklaim untuk skor tinggi
+- **Ending Rahasia** — Pesan spesial tersembunyi untuk yang benar-benar kenal!
+- **Efek Konfeti** — Perayaan di layar hasil
 
 ## Tech Stack
 
